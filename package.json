@@ -1,0 +1,34 @@
+{
+  "name": "@aaronmorris-dev/pi-skills",
+  "version": "1.0.0",
+  "description": "Pi skills for code quality: code-simplifier (clean up recently written code) and code-health (systematic 20-dimension codebase analysis and fix loop)",
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "code-quality",
+    "code-health",
+    "code-simplifier",
+    "refactoring",
+    "technical-debt"
+  ],
+  "author": {
+    "name": "Aaron Morris",
+    "url": "https://github.com/aaronmorris-dev"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aaronmorris-dev/pi-skills.git"
+  },
+  "homepage": "https://github.com/aaronmorris-dev/pi-skills#readme",
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ]
+}
